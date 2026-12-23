@@ -32,6 +32,7 @@ systemctl disable apt-daily-upgrade.service
 systemctl disable chrony.service
 systemctl disable igmpproxy.service
 systemctl disable wide-dhcpv6-client.service
+systemctl disable dhcpcd.service || true
 systemctl disable lm-sensors.service
 systemctl disable snmpd.service
 systemctl disable conserver-server.service
@@ -64,6 +65,7 @@ systemctl disable suricata.service
 systemctl disable vyconfd.service
 systemctl disable vpp.service
 systemctl disable vyos-netlinkd.service
+systemctl disable vyos-ipv6-poold.service
 
 echo I: Enabling services
 systemctl enable vyos-hostsd.service
