@@ -19,6 +19,10 @@ kernel_revision = "1"
 kernel_flavor = "vyos"
 bootloaders = "syslinux,grub-efi"
 
+packages = [
+  "qemu-guest-agent"
+]
+
 squashfs_compression_type = "xz -Xbcj x86 -b 256k -always-use-fragments -no-recovery"
 
 website_url = "https://vyos.io"
